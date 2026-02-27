@@ -1,0 +1,276 @@
+{
+  "$schema": "Politrack seed data — dados reais de políticos + posts simulados realistas",
+  "$note": "Usar este arquivo para seed do banco local. NUNCA Lorem Ipsum.",
+
+  "politicians": [
+    {
+      "externalId": "204554",
+      "source": "camara",
+      "name": "Nikolas Ferreira",
+      "slug": "nikolas-ferreira-pl-mg",
+      "party": "PL",
+      "stateUf": "MG",
+      "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/204554.jpg",
+      "role": "deputado",
+      "legislature": "57",
+      "status": "active"
+    },
+    {
+      "externalId": "204521",
+      "source": "camara",
+      "name": "Tabata Amaral",
+      "slug": "tabata-amaral-psb-sp",
+      "party": "PSB",
+      "stateUf": "SP",
+      "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/204521.jpg",
+      "role": "deputado",
+      "legislature": "57",
+      "status": "active"
+    },
+    {
+      "externalId": "160527",
+      "source": "camara",
+      "name": "Eduardo Bolsonaro",
+      "slug": "eduardo-bolsonaro-pl-sp",
+      "party": "PL",
+      "stateUf": "SP",
+      "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/160527.jpg",
+      "role": "deputado",
+      "legislature": "57",
+      "status": "active"
+    },
+    {
+      "externalId": "204560",
+      "source": "camara",
+      "name": "Guilherme Boulos",
+      "slug": "guilherme-boulos-psol-sp",
+      "party": "PSOL",
+      "stateUf": "SP",
+      "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/204560.jpg",
+      "role": "deputado",
+      "legislature": "57",
+      "status": "active"
+    },
+    {
+      "externalId": "74371",
+      "source": "camara",
+      "name": "Erika Hilton",
+      "slug": "erika-hilton-psol-sp",
+      "party": "PSOL",
+      "stateUf": "SP",
+      "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/220593.jpg",
+      "role": "deputado",
+      "legislature": "57",
+      "status": "active"
+    },
+    {
+      "externalId": "5385",
+      "source": "senado",
+      "name": "Flávio Bolsonaro",
+      "slug": "flavio-bolsonaro-pl-rj",
+      "party": "PL",
+      "stateUf": "RJ",
+      "photoUrl": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5385.jpg",
+      "role": "senador",
+      "legislature": "57",
+      "status": "active"
+    },
+    {
+      "externalId": "5953",
+      "source": "senado",
+      "name": "Randolfe Rodrigues",
+      "slug": "randolfe-rodrigues-pt-ap",
+      "party": "PT",
+      "stateUf": "AP",
+      "photoUrl": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5953.jpg",
+      "role": "senador",
+      "legislature": "57",
+      "status": "active"
+    },
+    {
+      "externalId": "5732",
+      "source": "senado",
+      "name": "Simone Tebet",
+      "slug": "simone-tebet-mdb-ms",
+      "party": "MDB",
+      "stateUf": "MS",
+      "photoUrl": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5732.jpg",
+      "role": "senador",
+      "legislature": "57",
+      "status": "active"
+    },
+    {
+      "externalId": "204529",
+      "source": "camara",
+      "name": "André Janones",
+      "slug": "andre-janones-avante-mg",
+      "party": "AVANTE",
+      "stateUf": "MG",
+      "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/204529.jpg",
+      "role": "deputado",
+      "legislature": "57",
+      "status": "active"
+    },
+    {
+      "externalId": "178957",
+      "source": "camara",
+      "name": "Marcel van Hattem",
+      "slug": "marcel-van-hattem-novo-rs",
+      "party": "NOVO",
+      "stateUf": "RS",
+      "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/178957.jpg",
+      "role": "deputado",
+      "legislature": "57",
+      "status": "active"
+    }
+  ],
+
+  "posts": [
+    {
+      "politicianSlug": "nikolas-ferreira-pl-mg",
+      "type": "voto",
+      "title": "Nikolas Ferreira votou SIM na PEC 65/2023 (Autonomia do Banco Central)",
+      "summary": "O deputado Nikolas Ferreira (PL-MG) votou favoravelmente à PEC que transforma o Banco Central em empresa pública de natureza especial, conferindo autonomia financeira e orçamentária à instituição.",
+      "factData": {
+        "type": "voto",
+        "proposicaoId": "2366818",
+        "proposicaoTitulo": "PEC 65/2023",
+        "voto": "sim",
+        "resultado": "aprovado",
+        "totalSim": 344,
+        "totalNao": 89,
+        "totalAbstencao": 12
+      },
+      "sourceUrl": "https://www.camara.leg.br/propostas-legislativas/2366818",
+      "sourceName": "Câmara dos Deputados",
+      "engagementScore": 8500,
+      "publishedAt": "2025-11-19T18:30:00Z"
+    },
+    {
+      "politicianSlug": "tabata-amaral-psb-sp",
+      "type": "gasto",
+      "title": "Tabata Amaral registrou gasto de R$ 4.280,00 em divulgação de atividade parlamentar",
+      "summary": "A deputada Tabata Amaral (PSB-SP) utilizou a cota parlamentar para despesa de divulgação de atividade parlamentar no valor de R$ 4.280,00, referente a serviços gráficos.",
+      "factData": {
+        "type": "gasto",
+        "categoria": "Divulgação da Atividade Parlamentar",
+        "valor": 428000,
+        "fornecedor": "Gráfica Express LTDA",
+        "documento": "NF 2025/001234",
+        "dataDocumento": "2025-10-15"
+      },
+      "sourceUrl": "https://www.camara.leg.br/cota-parlamentar",
+      "sourceName": "CEAP - Câmara dos Deputados",
+      "engagementScore": 3200,
+      "publishedAt": "2025-11-20T14:00:00Z"
+    },
+    {
+      "politicianSlug": "guilherme-boulos-psol-sp",
+      "type": "projeto",
+      "title": "Guilherme Boulos apresentou PL 4521/2025 — Regulamentação do Trabalho por Aplicativo",
+      "summary": "O deputado Guilherme Boulos (PSOL-SP) apresentou projeto de lei que estabelece direitos trabalhistas mínimos para profissionais que prestam serviços por meio de plataformas digitais, incluindo motoristas e entregadores.",
+      "factData": {
+        "type": "projeto",
+        "proposicaoId": "2401234",
+        "siglaTipo": "PL",
+        "numero": 4521,
+        "ano": 2025,
+        "ementa": "Regulamenta as relações de trabalho em plataformas digitais de transporte e entrega.",
+        "situacao": "Tramitando",
+        "dataApresentacao": "2025-11-10"
+      },
+      "sourceUrl": "https://www.camara.leg.br/propostas-legislativas/2401234",
+      "sourceName": "Câmara dos Deputados",
+      "engagementScore": 6700,
+      "publishedAt": "2025-11-10T10:00:00Z"
+    },
+    {
+      "politicianSlug": "randolfe-rodrigues-pt-ap",
+      "type": "noticia",
+      "title": "Randolfe Rodrigues defende votação da reforma tributária no Senado até dezembro",
+      "summary": "O senador e líder do governo no Congresso, Randolfe Rodrigues (PT-AP), afirmou que a regulamentação da reforma tributária será votada no Senado antes do recesso parlamentar de dezembro.",
+      "factData": {
+        "type": "noticia",
+        "fonte": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2025/11/18/reforma-tributaria",
+        "imageUrl": null,
+        "resumo": "Líder do governo defende votação da reforma tributária até dezembro de 2025."
+      },
+      "sourceUrl": "https://www12.senado.leg.br/noticias",
+      "sourceName": "Agência Senado",
+      "engagementScore": 4100,
+      "publishedAt": "2025-11-18T16:45:00Z"
+    },
+    {
+      "politicianSlug": "flavio-bolsonaro-pl-rj",
+      "type": "gasto",
+      "title": "Flávio Bolsonaro registrou gasto de R$ 12.750,00 em passagens aéreas",
+      "summary": "O senador Flávio Bolsonaro (PL-RJ) registrou despesa de R$ 12.750,00 referente a passagens aéreas no trecho Rio de Janeiro–Brasília (ida e volta), utilizando a cota para exercício da atividade parlamentar.",
+      "factData": {
+        "type": "gasto",
+        "categoria": "Passagens Aéreas",
+        "valor": 1275000,
+        "fornecedor": "LATAM Airlines Brasil",
+        "documento": "BPE 2025/56789",
+        "dataDocumento": "2025-11-05"
+      },
+      "sourceUrl": "https://www6.senado.leg.br/transparencia/",
+      "sourceName": "Portal da Transparência - Senado",
+      "engagementScore": 5800,
+      "publishedAt": "2025-11-12T09:00:00Z"
+    },
+    {
+      "politicianSlug": "erika-hilton-psol-sp",
+      "type": "voto",
+      "title": "Erika Hilton votou NÃO na PEC 6/2025 (Redução da Maioridade Penal)",
+      "summary": "A deputada Erika Hilton (PSOL-SP) votou contrariamente à proposta que reduz a maioridade penal de 18 para 16 anos para crimes hediondos. A PEC foi rejeitada em plenário.",
+      "factData": {
+        "type": "voto",
+        "proposicaoId": "2410567",
+        "proposicaoTitulo": "PEC 6/2025",
+        "voto": "nao",
+        "resultado": "rejeitado",
+        "totalSim": 198,
+        "totalNao": 267,
+        "totalAbstencao": 8
+      },
+      "sourceUrl": "https://www.camara.leg.br/propostas-legislativas/2410567",
+      "sourceName": "Câmara dos Deputados",
+      "engagementScore": 9200,
+      "publishedAt": "2025-11-22T20:15:00Z"
+    },
+    {
+      "politicianSlug": "marcel-van-hattem-novo-rs",
+      "type": "projeto",
+      "title": "Marcel van Hattem apresentou PL 3890/2025 — Redução de Impostos sobre Tecnologia",
+      "summary": "O deputado Marcel van Hattem (NOVO-RS) apresentou projeto que reduz IPI e ICMS sobre equipamentos de tecnologia da informação fabricados no Brasil, visando estimular a competitividade do setor nacional.",
+      "factData": {
+        "type": "projeto",
+        "proposicaoId": "2405678",
+        "siglaTipo": "PL",
+        "numero": 3890,
+        "ano": 2025,
+        "ementa": "Reduz alíquotas de IPI e ICMS sobre equipamentos de TI fabricados em território nacional.",
+        "situacao": "Tramitando",
+        "dataApresentacao": "2025-10-28"
+      },
+      "sourceUrl": "https://www.camara.leg.br/propostas-legislativas/2405678",
+      "sourceName": "Câmara dos Deputados",
+      "engagementScore": 3900,
+      "publishedAt": "2025-10-28T11:30:00Z"
+    }
+  ],
+
+  "trends": [
+    { "topic": "PEC 65/2023 — Autonomia do Banco Central", "category": "voto", "score": 9800, "postCount": 47 },
+    { "topic": "Reforma Tributária — Regulamentação", "category": "projeto", "score": 8900, "postCount": 38 },
+    { "topic": "Cota Parlamentar — Gastos de Novembro", "category": "gasto", "score": 7200, "postCount": 156 },
+    { "topic": "PEC 6/2025 — Maioridade Penal", "category": "voto", "score": 6800, "postCount": 32 },
+    { "topic": "Orçamento 2026 — Emendas Parlamentares", "category": "gasto", "score": 6500, "postCount": 89 },
+    { "topic": "Trabalho por Aplicativo — Regulamentação", "category": "projeto", "score": 5900, "postCount": 24 },
+    { "topic": "Marco da IA — Votação em Plenário", "category": "voto", "score": 5400, "postCount": 19 },
+    { "topic": "CPMI das Bets — Relatório Final", "category": "noticia", "score": 4800, "postCount": 67 },
+    { "topic": "Imposto sobre Grandes Fortunas", "category": "projeto", "score": 4200, "postCount": 15 },
+    { "topic": "Auxílio-Moradia Senadores — Transparência", "category": "gasto", "score": 3800, "postCount": 41 }
+  ]
+}

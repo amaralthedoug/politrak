@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm add:*)",
+      "Bash(curl:*)",
+      "Bash(python3:*)",
+      "mcp__playwright__browser_navigate"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "supabase",
+    "playwright"
+  ]
+}

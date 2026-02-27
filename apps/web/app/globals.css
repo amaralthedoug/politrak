@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Surface */
+  --surface-page: #FFFFFF;
+  --surface-card: #FFFFFF;
+  --surface-secondary: #F7F9FA;
+  --surface-hover: rgba(0, 0, 0, 0.015);
+  --surface-active: rgba(0, 0, 0, 0.04);
+  --surface-divider: #EFF3F4;
+  --surface-overlay: rgba(0, 0, 0, 0.4);
+
+  /* Text */
+  --text-primary: #0F1419;
+  --text-secondary: #536471;
+  --text-tertiary: #6E767D;
+  --text-placeholder: #AAB8C2;
+  --text-inverse: #FFFFFF;
+
+  /* Brand */
+  --brand-primary: #1D9BF0;
+  --brand-hover: #1A8CD8;
+  --brand-active: #1878B8;
+  --brand-subtle: #E8F5FD;
+
+  /* Semantic */
+  --success: #00BA7C;
+  --success-text: #006A46;
+  --success-bg: #E6F9ED;
+  --error: #F91880;
+  --error-text: #9A0C35;
+  --error-bg: #FDE8EC;
+  --warning: #FFB300;
+  --warning-text: #FF6F00;
+  --warning-bg: #FFF8E1;
+
+  /* Political Categories */
+  --political-voto: #A855F7;
+  --political-voto-bg: #F3E8FD;
+  --political-voto-text: #6B21A8;
+  --political-gasto: #FF9800;
+  --political-gasto-bg: #FFF3E0;
+  --political-gasto-text: #F57C00;
+  --political-projeto: #1D9BF0;
+  --political-projeto-bg: #E8F5FD;
+  --political-projeto-text: #1D9BF0;
+  --political-noticia: #536471;
+  --political-noticia-bg: #F7F9FA;
+  --political-noticia-text: #536471;
+
+  /* Gray scale */
+  --gray-50: #F7F9FA;
+  --gray-100: #EFF3F4;
+  --gray-200: #E1E8ED;
+  --gray-300: #CFD9DE;
+  --gray-400: #AAB8C2;
+  --gray-500: #6E767D;
+  --gray-600: #536471;
+  --gray-700: #3A4750;
+  --gray-900: #0F1419;
+
+  /* Layout */
+  --sidebar-width: 275px;
+  --feed-max-width: 600px;
+  --aside-width: 350px;
+  --topbar-height: 53px;
+  --bottombar-height: 53px;
+
+  /* Focus */
+  --focus-ring: 0 0 0 2px #1D9BF0;
+}
+
+.dark {
+  --surface-page: #000000;
+  --surface-card: #16181C;
+  --surface-secondary: #1D1F23;
+  --surface-hover: rgba(255, 255, 255, 0.03);
+  --surface-active: rgba(255, 255, 255, 0.06);
+  --surface-divider: #2F3336;
+  --surface-overlay: rgba(91, 112, 131, 0.4);
+
+  --text-primary: #E7E9EA;
+  --text-secondary: #71767B;
+  --text-tertiary: #71767B;
+  --text-placeholder: #6E767D;
+  --text-inverse: #0F1419;
+
+  --gray-50: #16181C;
+  --gray-100: #2F3336;
+  --gray-200: #3A3D41;
+  --gray-900: #E7E9EA;
+}
+
+/* ─── Base ─── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--surface-page);
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+/* ─── Focus ─── */
+:focus-visible {
+  outline: 2px solid var(--brand-primary);
+  outline-offset: 2px;
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gray-300);
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gray-400);
+}
+
+/* ─── Reduced Motion ─── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ─── Interactive base ─── */
+button, a, [role="button"] {
+  cursor: pointer;
+}
+
+/* ─── Typography tokens ─── */
+.text-display-lg { font-size: 1.75rem; font-weight: 800; line-height: 1.2; letter-spacing: -0.03em; }
+.text-heading-xl { font-size: 1.35rem; font-weight: 800; line-height: 1.25; letter-spacing: -0.02em; }
+.text-heading-lg { font-size: 1.15rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; }
+.text-heading-md { font-size: 1rem; font-weight: 700; line-height: 1.35; }
+.text-body-lg { font-size: 1rem; font-weight: 400; line-height: 1.5; }
+.text-body-md { font-size: 0.93rem; font-weight: 400; line-height: 1.5; }
+.text-body-sm { font-size: 0.87rem; font-weight: 400; line-height: 1.45; }
+.text-caption { font-size: 0.8rem; font-weight: 400; line-height: 1.4; }
+.text-overline { font-size: 0.73rem; font-weight: 600; line-height: 1.3; text-transform: uppercase; letter-spacing: 0.05em; }
